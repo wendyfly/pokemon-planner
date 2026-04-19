@@ -80,6 +80,7 @@ export default function WeeklyView({ state, onDayClick }) {
                           title={t.name}
                         >
                           {t.name}
+                          <span className="week-task-time">{formatTime12(t.startTime)}–{formatTime12(t.endTime)}</span>
                         </div>
                       );
                     })}

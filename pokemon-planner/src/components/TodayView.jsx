@@ -397,7 +397,7 @@ export default function TodayView({ store }) {
                     {isCelebrating && <span className="confetti-emoji"> 🎉</span>}
                   </div>
                   <div className="task-meta">
-                    {formatTime12(task.startTime)} · {task.estimatedMinutes} min
+                    {formatTime12(task.startTime)} – {formatTime12(task.endTime)} · {task.estimatedMinutes} min
                     {task.status === 'started' && task.startedAt && (
                       <span style={{ color: '#E65100', marginLeft: 6 }}>
                         ▶ Started {formatTime12(msToHHMM(task.startedAt))}
