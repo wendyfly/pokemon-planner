@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   getMonthStart, getDaysInMonth, addDays, getTodayString,
-  parseDateString, getDateString, getDayOfWeek,
+  parseDateString, getDateString, getDayOfWeek, formatTime12,
 } from '../utils.js';
 import { getPokemon, getPokemonSprite } from '../pokemon.js';
 
@@ -75,7 +75,7 @@ export default function MonthlyView({ state, onDayClick }) {
                         key={t.id}
                         className="month-pokemon-dot"
                         style={{ background: poke.bg, border: `1px solid ${poke.color}` }}
-                        title={t.name}
+                        title={`${t.name} (${formatTime12(t.startTime)}–${formatTime12(t.endTime)})`}
                       >
                         <img
                           src={getPokemonSprite(poke.id)}

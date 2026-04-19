@@ -465,10 +465,19 @@ body {
   padding: 1px 3px;
   font-size: 0.58rem;
   font-weight: 700;
+  overflow: hidden;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.week-task-time {
+  font-size: 0.5rem;
+  font-weight: 600;
+  opacity: 0.9;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  color: white;
 }
 
 /* ---- MONTH CALENDAR ---- */
